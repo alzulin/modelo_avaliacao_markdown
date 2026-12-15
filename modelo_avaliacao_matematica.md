@@ -1,21 +1,37 @@
-# [Nome da Instituição de Ensino]
+<style>
+    table {
+        width: 100%;
+        table-layout: auto;
+    }
 
-## Avaliação de Matemática — [1º Bimestre / 2026]
+    th:first-child, td:first-child {
+        width: 1%;
+        white-space: nowrap;
+    }
+
+    th:not(:first-child), td:not(:first-child) {
+        width: auto;
+    }
+</style>
+
+# CEEP - Centro Estadual de Educação Profissional Pe Joseir Sversutti
+
+## Avaliação de Matemática — [1º Trimestre / 2026]
 
 | Campo | Informação |
 | :--- | :--- |
 | **Disciplina** | Matemática |
 | **Professor(a)** | Zulin |
-| **Turma / Série** | [Ex.: 2º Ano A — Ensino Médio] |
-| **Data** | [DD/MM/AAAA] |
-| **Duração** | [Ex.: 100 minutos] |
+| **Turma** | 1º A - DS |
+| **Data** | 15/12/2026 |
+| **Duração** | 100 minutos |
 | **Valor** | [10,0 pontos] |
 
 | Identificação do(a) Estudante | Dados |
 | :--- | :--- |
-| **Nome Completo** | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
-| **Nº / Matrícula** | \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ |
-| **Nota Obtida** | \_\_\_\_\_\_\_\_ / [10,0] |
+| **Nome Completo** |  |
+| **Nº da chamada** | |
+| **Nota Obtida** |  / [10,0] |
 
 ---
 
@@ -23,13 +39,13 @@
 >
 > 1. Leia atentamente todos os enunciados antes de iniciar a resolução.
 > 2. Utilize caneta esferográfica de tinta azul ou preta para registrar as respostas definitivas.
-> 3. Nas questões discursivas, apresente todos os cálculos e justificativas de forma organizada; respostas sem desenvolvimento não serão consideradas.
-> 4. [Permitido / Não é permitido] o uso de calculadora ou materiais de consulta.
-> 5. Ao finalizar, revise suas respostas e preencha o quadro de identificação acima.
+> 3. Apresente todos os cálculos e justificativas de forma organizada; respostas sem desenvolvimento não serão consideradas.
+> 4. Não é permitido o uso de calculadora ou materiais de consulta.
+> 5. Ao finalizar, revise suas respostas e não de preencha o quadro de identificação acima.
 
 ---
 
-## Formulário de Apoio *(Opcional)*
+## Formulário de Apoio
 
 | Conceito | Expressão |
 | :--- | :--- |
